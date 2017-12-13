@@ -1,9 +1,9 @@
 # Job config editor keyboard shortcuts
 
 **Ctrl-F / Cmd-F**  
-Start searching  
+- Start searching  
 **Ctrl-G / Cmd-G**  
-  Find next  
+- Find next  
 **Shift-Ctrl-G / Shift-Cmd-G**  
   Find previous  
 **Shift-Ctrl-F / Cmd-Option-F**  
