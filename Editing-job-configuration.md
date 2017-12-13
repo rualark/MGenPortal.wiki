@@ -1,0 +1,1 @@
+You can edit job configuration on the job page
