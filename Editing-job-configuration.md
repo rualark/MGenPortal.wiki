@@ -1,4 +1,5 @@
 # Job config editor keyboard shortcuts
+
 **Ctrl-F / Cmd-F**
   Start searching
 **Ctrl-G / Cmd-G**
