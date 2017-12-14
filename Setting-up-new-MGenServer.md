@@ -6,4 +6,5 @@ The more servers you have, the less time jobs wait in queue for free server
   - Disable sleep and hibernation 
 - Install Mysql ODBC driver
 - Install MGen
+- Install Reaper
 - Connect share from web server to folder MGen/share
