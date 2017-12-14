@@ -10,6 +10,7 @@ The more servers you have, the less time jobs wait in queue for free server
 - Install Reaper
   - Install virtual instruments
 - Install MGen
+  - Needs Visual Studio 2017 redistributable
   - Connect share from web server to folder MGen/share
   - Specify ODBC login/password in server/server.pl
   - Check paths to executables in server/server.pl
