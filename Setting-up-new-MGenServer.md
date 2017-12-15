@@ -13,6 +13,7 @@ The more servers you have, the less time jobs wait in queue for free server
   - Open MGen/Reaper/orchestra5.rpp
   - Import LUA script MGen/Reaper/render-midi.lua and assign F12 keyboard shortcut
   - Set up render dialog: https://i.imgur.com/wRmavnX.png
+  - Set up MIDI File Import dialog: https://i.imgur.com/cgJMIwR.png
 - Install MGen
   - Needs Visual Studio 2017 redistributable
   - Connect share from web server to folder MGen/share
