@@ -19,3 +19,4 @@ The more servers you have, the less time jobs wait in queue for free server
   - Connect share from web server to folder MGen/share
   - Specify ODBC login/password in server/server.pl
   - Check paths to executables in server/server.pl
+  - Set playback speed to 100 in configs/settings.pl
