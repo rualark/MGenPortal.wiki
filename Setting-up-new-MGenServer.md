@@ -21,4 +21,5 @@ The more servers you have, the less time jobs wait in queue for free server
   - Check paths to executables in server/server.pl
   - Set playback speed to 100 in configs/settings.pl
   - Run to activate MGenServer monitoring: server/disable-wer-ui.reg
+  - Run to disable antispyware: server/disable-antispyware.reg
   - Set reaper start pause in /server/server.pl
