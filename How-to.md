@@ -5,3 +5,4 @@
 - If you choose to export MP3 with stems, you will find separate file for each stem in job folder. Click job status icon, then "Browse results, configs and logs".
 - If results of your processing were deleted due to expiration, you can rerun jobs again. Also, you can increase expiration period for each upload.
 - If you have DAW and the same virtual instruments installed, you can download "prepared" MIDI, import it into DAW and tweak notes, velocities and CCs. Click job status icon, then "Browse results, configs and logs", download *.midi file.
+- All continuous control (CC) events in your uploaded MIDI file are ignored. System uses only notes and their velocities to build new continuous controls for dynamics, vibrato intensity, vibrato speed.
