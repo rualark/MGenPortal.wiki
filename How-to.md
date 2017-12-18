@@ -4,3 +4,4 @@
 - You can tweak a lot of performance parameters for each instrument, e.g. to use less glissando articulations, to make automatic crescendo faster, to decrease randomization, to make legato transitions shorter. Later I will update this document and show you how to do this.
 - If you choose to export MP3 with stems, you will find separate file for each stem in job folder. Click job status icon, then "Browse results, configs and logs".
 - If results of your processing were deleted due to expiration, you can rerun jobs again. Also, you can increase expiration period for each upload.
+- If you have DAW and the same virtual instruments installed, you can download "prepared" MIDI, import it into DAW and tweak notes, velocities and CCs. Click job status icon, then "Browse results, configs and logs", download *.midi file.
