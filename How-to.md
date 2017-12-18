@@ -1,3 +1,3 @@
-# How to perform with best quality
+# How to render MP3 with best quality
 - Most instruments are solo (piano). You can assign multiple MIDI tracks to one solo instrument, but if multiple tracks try to play to same solo instrument at the same time, you will probably get bad results.
 - You can tweak a lot of performance parameters for each instrument, e.g. to use less glissando articulations, to make automatic crescendo faster, to decrease randomization, to make legato transitions shorter. Later I will update this document and show you how to do this.
