@@ -1,5 +1,14 @@
 # Why edit job configuration
-Job configuration allow you to control hundreds of parameters.
+Job configuration allow you to control hundreds of parameters, which cannot be changed with GUI.
+
+# Where to edit job configuration
+To edit job configuration, click on job status icon and scroll page down to config editor
+
+# What can I change in job configuration
+Actually, you can change anything and add new configuration lines
+
+# How to add comments 
+Start your comments with # sign
 
 # Job config editor keyboard shortcuts
 
