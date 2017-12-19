@@ -7,7 +7,7 @@ Assign values to parameters:
 > another_parameter = "ABC"
 
 Start your comments with # sign:  
-> # This whole line is just a comment  
+> \# This whole line is just a comment  
 > some_parameter = 1 # This is a comment for this parameter
 
 # Job config editor keyboard shortcuts
