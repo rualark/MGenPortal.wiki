@@ -5,6 +5,7 @@ Job configuration allow you to control hundreds of parameters, which cannot be c
 Assign values to parameters:  
 `some_parameter = 1`  
 > `another_parameter = "ABC"`  
+
 Start your comments with # sign  
 
 # Job config editor keyboard shortcuts
