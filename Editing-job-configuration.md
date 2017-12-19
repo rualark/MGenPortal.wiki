@@ -10,7 +10,7 @@ Start your comments with # sign:
 > \# This whole line is just a comment  
 > some_parameter = 1 # This is a comment for this parameter
 
-# What to change in job configuration
+# What can I change in job configuration
 1. Most simple and stable way is just to change values of parameters which already exist in your job config. We tried to put most important parameters in so that it is easy for you to change them. Read comments for each parameter:
 > show_correct_hatch = 1 # Set to 1 to mark corrected notes with hatch  
 
