@@ -24,8 +24,11 @@ Start your comments with # sign:
 > rnd_vel = 8 # Randomize note velocity not greater than this percent  
 > rnd_dyn = 8 # Randomize step dynamics not greater than this percent  
 
+If there are multiple instruments of same type, specify particula instrument config after slash:
 
-
+> Instrument "Trumpet/SM Trumpet"  
+> nonlegato_freq = 13 # Frequency (in percent) when legato can be replaced with non-legato by moving note end to the left  
+> nonlegato_minlen = 200 # Minimum note length (in ms) allowed to convert to nonlegato  
 
 # Job config editor keyboard shortcuts
 - Ctrl-F / Cmd-F  
