@@ -1,3 +1,6 @@
+# Why edit job configuration
+Job configuration allow you to control hundreds of parameters.
+
 # Job config editor keyboard shortcuts
 
 - Ctrl-F / Cmd-F  
