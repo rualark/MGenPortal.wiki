@@ -2,10 +2,10 @@
 Job configuration allow you to control hundreds of parameters, which cannot be changed with GUI. To edit job configuration, click on job status icon and scroll page down to config editor. You can change anything and add new configuration lines, but be aware that this can lead to errors, you will find them in MGen warnings log on job page.
 
 # Configuration file syntax
-Assign values to parameters:
-`some_parameter = 1
-another_parameter = "ABC"`
-Start your comments with # sign
+Assign values to parameters:  
+`some_parameter = 1  
+another_parameter = "ABC"`  
+Start your comments with # sign  
 
 # Job config editor keyboard shortcuts
 
