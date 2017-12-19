@@ -14,9 +14,9 @@ Start your comments with # sign:
 1. Most simple and stable way is just to change values of parameters which already exist in your job config. We tried to put most important parameters in so that it is easy for you to change them. Read comments for each parameter:
 > show_correct_hatch = 1 # Set to 1 to mark corrected notes with hatch  
 
-2. If needed parameter is not in your config, go to default config of your algorithm and see if there are parameters that you need (click "Example and include configs" button under job config, click your algorithm and go to include folder).
+2. If needed parameter is not in your config, go to default config of your MGen algorithm and see if there are parameters that you need (click "Example and include configs" button under job config, click your algorithm and go to include folder).
 
-3. You can also look at example configs (click "Example and include configs" button under job config, click your algorithm and choose any config file).
+3. You can also look at example configs (click "Example and include configs" button under job config, click your MGen algorithm and choose any config file).
 
 4. Also, you can change instrument parameters. For that you have to specify instrument and on next lines you can change its parameters. To find default values for parameters and know which parameters exist for each instrument, click "Instrument configs" button below job config, then click on needed instrument:
 
