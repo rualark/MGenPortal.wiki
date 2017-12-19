@@ -16,8 +16,18 @@ Start your comments with # sign:
 
 2. If needed parameter is not in your config, go to default config of your algorithm and see if there are parameters that you need (click "Example and include configs" button under job config, click your algorithm and go to include folder).
 
-# Job config editor keyboard shortcuts
+3. You can also look at example configs (click "Example and include configs" button under job config, click your algorithm and choose any config file).
 
+4. Also, you can change instrument parameters. For that you have to specify instrument and on next lines you can change its parameters. To find default values for parameters and know which parameters exist for each instrument, click "Instrument configs" button below job config, then click on needed instrument:
+
+> Instrument Violin  
+> rnd_vel = 8 # Randomize note velocity not greater than this percent  
+> rnd_dyn = 8 # Randomize step dynamics not greater than this percent  
+
+
+
+
+# Job config editor keyboard shortcuts
 - Ctrl-F / Cmd-F  
 Start searching  
 - Ctrl-G / Cmd-G  
